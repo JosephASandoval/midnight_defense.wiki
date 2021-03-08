@@ -2,7 +2,7 @@ Welcome to the midnight_defense wiki!
 
 # **Midnight Defense Project Design Documents**
 
-[Midnight Defense Live](https://github.com/JosephASandoval/midnight_defense/wiki)
+[Midnight Defense Live](https://josephasandoval.github.io/midnight_defense/)
 
 * [Overview](https://github.com/JosephASandoval/midnight_defense/wiki/Overview)
 
