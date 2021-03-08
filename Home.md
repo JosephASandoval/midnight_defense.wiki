@@ -2,14 +2,14 @@ Welcome to the midnight_defense wiki!
 
 # **Midnight Defense Project Design Documents**
 
-[Midnight Defense Live](https://github.com/JosephASandoval/javascript_project/wiki)
+[Midnight Defense Live](https://github.com/JosephASandoval/midnight_defense/wiki)
 
-* [Overview](https://github.com/JosephASandoval/javascript_project/wiki/Overview)
+* [Overview](https://github.com/JosephASandoval/midnight_defense/wiki/Overview)
 
-* [MVPs and Timeline](https://github.com/JosephASandoval/javascript_project/wiki/MVPs-and-Timeline)
+* [MVPs and Timeline](https://github.com/JosephASandoval/midnight_defense/wiki/MVPs-and-Timeline)
 
-* [Wireframes](https://github.com/JosephASandoval/javascript_project/wiki/Wireframes)
+* [Wireframes](https://github.com/JosephASandoval/midnight_defense/wiki/Wireframes)
 
-* [Technologies](https://github.com/JosephASandoval/javascript_project/wiki/Technologies)
+* [Technologies](https://github.com/JosephASandoval/midnight_defense/wiki/Technologies)
 
-* [Credits](https://github.com/JosephASandoval/javascript_project/wiki/Credits)
+* [Credits](https://github.com/JosephASandoval/midnight_defense/wiki/Credits)
